@@ -119,22 +119,4 @@ To combine my experience in industrial automation, operational technology, and s
 
 ---
 
-## 📊 GitHub Stats
-
-```markdown
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=rgb-alt&show_icons=true&theme=github_dark)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=rgb-alt&layout=compact&theme=github_dark)
-```
-
----
-
-## 📫 Connect With Me
-
-- 💼 LinkedIn: https://www.linkedin.com/in/reynnier-greg-banaban
-- 🐙 GitHub: https://github.com/rgb-alt
-- 📍 Metro Manila, Philippines
-
----
-
 > **"Technology solves problems. Data explains why they happen. AI helps us act faster."**
