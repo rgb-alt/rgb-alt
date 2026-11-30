@@ -1,4 +1,4 @@
-# Hi, I'm Reynnier Greg Banaban 👋
+# Hi, I'm RGB 👋
 
 ### Systems Engineer | Data Analytics Practitioner | AI & Automation Enthusiast
 
