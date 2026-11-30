@@ -19,7 +19,7 @@ Today, I'm building expertise in Data Analytics, Machine Learning, and AI, combi
 - 🐍 Developing projects using Python, SQL, and Machine Learning
 - 🤖 Exploring AI Applications, LLMs, and Agentic AI
 - 📈 Interested in Data Visualization, BI, and Decision Support Systems
-- 🎓 Currently studying in Uplift Code Camp's Python for Data & AI Program
+- 🎓 Uplift Code Camp's Python for Data & AI Program Alumni
 - 🌱 Continuous learner and builder
 
 ---
