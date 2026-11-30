@@ -26,6 +26,8 @@ Today, I'm expanding that engineering foundation into Data Analytics, Machine Le
 
 ## ⭐ Featured Projects
 
+https://rgb-alt.github.io/Projects.io/
+
 | Project | Business Question | Approach | Outcome | Recommendation |
 |----------|----------|----------|----------|----------|
 | **🛡️ Travel Shield Policy Explainer & Claim Assistant** | How can travel insurance customers better understand policy coverage and claims requirements? | NLP + Retrieval-Augmented Generation (RAG) + Streamlit + Claude API + PDF Processing | Multilingual AI assistant that explains policy provisions, answers customer questions, and assists claim workflows | Improve customer experience through AI-assisted self-service while reducing repetitive support inquiries |
