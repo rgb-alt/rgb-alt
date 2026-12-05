@@ -25,18 +25,12 @@ Today, I'm expanding that engineering foundation into Data Analytics, Machine Le
 ---
 
 ## ⭐ Featured Projects
-| ☀️ Solar Operations Monitoring Dashboard | How can solar plant operators monitor performance, visualize generation data, and gain operational insights through a centralized dashboard? | Streamlit + Python + Plotly + SCADA-Inspired UI + Interactive Data Visualization | Developed a multi-view solar monitoring dashboard featuring operational KPIs, energy analytics, Single Line Diagram (SLD), responsive navigation, and GitHub-style solar performance heatmaps | Extend support for OPC UA, Modbus, DNP3, and IEC-104 to enable real-time integration with industrial and utility-scale solar systems |
 
-Links
-
-🌐 Project Page: https://rgb-alt.github.io/Solar.io/
-🚀 Live Dashboard: https://solar-operations-monitoring-dashboard.streamlit.app/
-💻 Repository: https://github.com/rgb-alt/Solar-Operations-Monitoring-Dashboard
-
-https://rgb-alt.github.io/Projects.io/
+🌐 Portfolio: https://rgb-alt.github.io/Projects.io/
 
 | Project | Business Question | Approach | Outcome | Recommendation |
 |----------|----------|----------|----------|----------|
+| **☀️ Solar Operations Monitoring Dashboard** | How can solar plant operators monitor performance, visualize generation data, and gain operational insights through a centralized dashboard? | Streamlit + Python + Plotly + SCADA-Inspired UI + Interactive Data Visualization | Developed a multi-view solar monitoring dashboard featuring operational KPIs, energy analytics, Single Line Diagram (SLD), responsive navigation, and GitHub-style solar performance heatmaps | Extend support for OPC UA, Modbus, DNP3, and IEC-104 to enable real-time integration with industrial and utility-scale solar systems |
 | **🛡️ Travel Shield Policy Explainer & Claim Assistant** | How can travel insurance customers better understand policy coverage and claims requirements? | NLP + Retrieval-Augmented Generation (RAG) + Streamlit + Claude API + PDF Processing | Multilingual AI assistant that explains policy provisions, answers customer questions, and assists claim workflows | Improve customer experience through AI-assisted self-service while reducing repetitive support inquiries |
 | **📚 Research & Career Studio** | How can job seekers get targeted resume feedback and quickly find answers in dense reference documents? | Streamlit + PDF text extraction + page-based chunk retrieval + OpenAI, Claude, and Ollama backends | Two-tool app: a PDF chat with page-cited answers and a role-based resume reviewer with an 85/100 pass threshold | Offer as a self-service career tool; add semantic search to the Claude backend to improve retrieval beyond keyword matching |
 | **✈️ Philippine Airlines Review Analysis** | Which service factors most influence passenger recommendations? | Exploratory Data Analysis (EDA), Correlation Analysis, Data Visualization | Identified Value for Money and Ground Service as the strongest drivers of customer recommendations | Prioritize improvements in value perception and ground operations to maximize customer satisfaction |
@@ -45,6 +39,12 @@ https://rgb-alt.github.io/Projects.io/
 | **📊 Telco Customer Churn Analysis** | Which customer characteristics are associated with churn risk? | Data Cleaning + EDA + Customer Segmentation | Identified behavioral and subscription patterns associated with customer attrition | Enable targeted retention campaigns for high-risk customer groups |
 | **📘 Python for Data & AI Learning Journal** | How can a structured learning journey accelerate growth in Data Analytics and AI? | Documentation + Jupyter Notebooks + Reflection-Based Learning | Documented progression through Python, analytics, SQL, machine learning, and AI concepts | Demonstrates continuous learning, discipline, and technical communication skills |
 | **🧮 Tip Calculator** | How can bill-splitting calculations be automated through programming? | Python Fundamentals + Functions + User Input | Interactive application demonstrating core Python programming concepts | Establish a foundation for more advanced analytics and software projects |
+
+### ☀️ Solar Operations Monitoring Dashboard Links
+
+- 🌐 Project Page: https://rgb-alt.github.io/Solar.io/
+- 🚀 Live Dashboard: https://solar-operations-monitoring-dashboard.streamlit.app/
+- 💻 Repository: https://github.com/rgb-alt/Solar-Operations-Monitoring-Dashboard
 
 
 ## 🛠️ Technical Toolkit
