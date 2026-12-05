@@ -50,7 +50,7 @@ Today, I'm expanding that engineering foundation into Data Analytics, Machine Le
 ### 🧑‍💼 TalentIQ Links
 
 - 🌐 Project Page: https://rgb-alt.github.io/TalentIQ/
-- 🚀 Live Application: https://talentiq.streamlit.app/
+- 🚀 Live Application: https://talentiq-createyourfuture.streamlit.app
 - 💻 Repository: https://github.com/rgb-alt/TalentIQ
 
 
