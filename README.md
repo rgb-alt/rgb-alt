@@ -31,6 +31,7 @@ Today, I'm expanding that engineering foundation into Data Analytics, Machine Le
 | Project | Business Question | Approach | Outcome | Recommendation |
 |----------|----------|----------|----------|----------|
 | **☀️ Solar Operations Monitoring Dashboard** | How can solar plant operators monitor performance, visualize generation data, and gain operational insights through a centralized dashboard? | Streamlit + Python + Plotly + SCADA-Inspired UI + Interactive Data Visualization | Developed a multi-view solar monitoring dashboard featuring operational KPIs, energy analytics, Single Line Diagram (SLD), responsive navigation, and GitHub-style solar performance heatmaps | Extend support for OPC UA, Modbus, DNP3, and IEC-104 to enable real-time integration with industrial and utility-scale solar systems |
+| **🧑‍💼 TalentIQ: AI Resume Reviewer & Job Matching Assistant** | How can job seekers improve their resumes and evaluate alignment with target roles more effectively? | Streamlit + AI-Powered Resume Analysis + NLP + Job Description Matching + Multi-LLM Integration (OpenAI, Claude, Ollama) | Built an AI career assistant that evaluates resumes, provides role-specific feedback, assesses job fit, and generates actionable recommendations for improvement | Enhance matching accuracy using semantic embeddings, ATS scoring, and industry-specific evaluation models to deliver more personalized career guidance |
 | **🛡️ Travel Shield Policy Explainer & Claim Assistant** | How can travel insurance customers better understand policy coverage and claims requirements? | NLP + Retrieval-Augmented Generation (RAG) + Streamlit + Claude API + PDF Processing | Multilingual AI assistant that explains policy provisions, answers customer questions, and assists claim workflows | Improve customer experience through AI-assisted self-service while reducing repetitive support inquiries |
 | **📚 Research & Career Studio** | How can job seekers get targeted resume feedback and quickly find answers in dense reference documents? | Streamlit + PDF text extraction + page-based chunk retrieval + OpenAI, Claude, and Ollama backends | Two-tool app: a PDF chat with page-cited answers and a role-based resume reviewer with an 85/100 pass threshold | Offer as a self-service career tool; add semantic search to the Claude backend to improve retrieval beyond keyword matching |
 | **✈️ Philippine Airlines Review Analysis** | Which service factors most influence passenger recommendations? | Exploratory Data Analysis (EDA), Correlation Analysis, Data Visualization | Identified Value for Money and Ground Service as the strongest drivers of customer recommendations | Prioritize improvements in value perception and ground operations to maximize customer satisfaction |
@@ -44,7 +45,13 @@ Today, I'm expanding that engineering foundation into Data Analytics, Machine Le
 
 - 🌐 Project Page: https://rgb-alt.github.io/Solar.io/
 - 🚀 Live Dashboard: https://solar-operations-monitoring-dashboard.streamlit.app/
-- 💻 Repository: https://github.com/rgb-alt/Solar-Operations-Monitoring-Dashboard
+- 💻 Repository: https://github.com/rgb-alt/Solar-Operations-Monitoring-Dashboard.
+
+### 🧑‍💼 TalentIQ Links
+
+- 🌐 Project Page: https://rgb-alt.github.io/TalentIQ/
+- 🚀 Live Application: https://talentiq.streamlit.app/
+- 💻 Repository: https://github.com/rgb-alt/TalentIQ
 
 
 ## 🛠️ Technical Toolkit
