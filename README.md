@@ -25,6 +25,13 @@ Today, I'm expanding that engineering foundation into Data Analytics, Machine Le
 ---
 
 ## ⭐ Featured Projects
+| ☀️ Solar Operations Monitoring Dashboard | How can solar plant operators monitor performance, visualize generation data, and gain operational insights through a centralized dashboard? | Streamlit + Python + Plotly + SCADA-Inspired UI + Interactive Data Visualization | Developed a multi-view solar monitoring dashboard featuring operational KPIs, energy analytics, Single Line Diagram (SLD), responsive navigation, and GitHub-style solar performance heatmaps | Extend support for OPC UA, Modbus, DNP3, and IEC-104 to enable real-time integration with industrial and utility-scale solar systems |
+
+Links
+
+🌐 Project Page: https://rgb-alt.github.io/Solar.io/
+🚀 Live Dashboard: https://solar-operations-monitoring-dashboard.streamlit.app/
+💻 Repository: https://github.com/rgb-alt/Solar-Operations-Monitoring-Dashboard
 
 https://rgb-alt.github.io/Projects.io/
 
