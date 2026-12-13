@@ -28,7 +28,7 @@ Today, I'm expanding that engineering foundation into Data Analytics, Machine Le
 
 🌐 Portfolio: https://rgb-alt.github.io/Projects.io/
 
-| Project | Business Question | Approach | Outcome | Recommendation |
+| Project | Business Question | Approach | Outcome | Next Steps |
 |----------|----------|----------|----------|----------|
 | **☀️ Solar Operations Monitoring Dashboard** | How can solar plant operators monitor performance, visualize generation data, and gain operational insights through a centralized dashboard? | Streamlit + Python + Plotly + SCADA-Inspired UI + Interactive Data Visualization | Developed a multi-view solar monitoring dashboard featuring operational KPIs, energy analytics, Single Line Diagram (SLD), responsive navigation, and GitHub-style solar performance heatmaps | Extend support for OPC UA, Modbus, DNP3, and IEC-104 to enable real-time integration with industrial and utility-scale solar systems |
 | **🧑‍💼 TalentIQ: AI Resume Reviewer & Job Matching Assistant** | How can job seekers improve resume quality and better align their qualifications with target roles? | Streamlit + Generative AI + Resume Parsing + Job Description Analysis + ATS-Inspired Scoring | Developed an AI-powered career assistant that analyzes resumes, evaluates job fit, identifies skill gaps, and provides targeted improvement recommendations | Enhance candidate-job matching with semantic search, embeddings, and industry-specific scoring models |
