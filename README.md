@@ -26,7 +26,7 @@ Today, I'm expanding that engineering foundation into Data Analytics, Machine Le
 
 ## ⭐ Featured Projects
 
-🌐 Portfolio: https://rgb-alt.github.io/Projects.io/  |  https://rgb-alt.github.io/#projects
+🌐 Portfolio: https://rgb-alt.github.io/Projects.io/  |  https://rgb-alt.github.io/#top
 
 | Project | Business Question | Approach | Outcome |
 |----------|----------|----------|----------|
